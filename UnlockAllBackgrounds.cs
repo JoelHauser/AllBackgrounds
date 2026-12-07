@@ -54,8 +54,6 @@ public class UnlockAllBackgrounds(
                 Type = CustomisationType.ENVIRONMENT,
             });
             added++;
-
-            logger.Debug($"[UnlockAllBackgrounds] Unlocked {background.Properties?.Name ?? background.Name}");
         }
 
         logger.Success(
