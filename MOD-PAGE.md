@@ -24,3 +24,10 @@ Server only. With Fika, only the host needs it.
 ## Uninstall
 
 Delete `SPT_Runtime\user\mods\UnlockAllBackgrounds`.
+
+## Credits
+
+Shout-out to **amos**, whose
+[Server Room Backport](https://github.com/14amos/ServerRoomBackground) brought
+the Server Room to SPT 4.1 and was included in this mod's 4.1 version with their
+permission. Thanks, amos!
